@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impromptu practice lab | The Oratory Project</title>
+<meta name="description" content="Explore public speaking formats, study the craft of rhetoric, and practice impromptu speaking.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="practice">
+<header>
+ <div class="nav wrap"><a class="brand" href="index.html" aria-label="The Oratory Project home"><span class="mark">O<span>.</span></span><span>THE ORATORY<br><b>PROJECT</b></span></a>
+ <nav class="quick-nav" aria-label="Quick navigation"><a href="formats.html">Formats</a><a href="principles.html">Principles</a><a href="practice.html" aria-current="page">Practice lab</a><a href="founder.html">Founder</a></nav>
+ <div class="nav-right"><a class="nav-cta" href="practice.html">Start practicing</a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-haspopup="dialog" aria-expanded="false"><span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span><span>Menu</span></button></div></div>
+</header>
+<dialog id="siteMenu" class="site-menu" aria-labelledby="menuHeading"><div class="drawer-top"><div><a class="brand" href="index.html" aria-label="The Oratory Project home"><span class="mark">O<span>.</span></span><span>THE ORATORY<br><b>PROJECT</b></span></a></div><button id="closeMenu" class="close menu-close" aria-label="Close navigation menu" type="button">×</button></div>
+<div class="drawer-body"><h2 id="menuHeading">Explore</h2><nav class="drawer-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="formats.html">Speech formats</a><a href="principles.html">Principles of rhetoric</a><a href="practice.html" aria-current="page">Practice lab</a><a href="founder.html">Meet the founder</a></nav><p class="eyebrow drawer-label">WIDPSC EVENTS</p><nav class="drawer-formats" aria-label="WIDPSC events"><a href="after-dinner.html">After-Dinner Speaking</a><a href="impromptu.html">Impromptu Speaking</a><a href="persuasive.html">Persuasive Speaking</a><a href="interpretive.html">Interpretive Reading</a><a href="debating.html">Parliamentary Debate</a></nav><p class="eyebrow drawer-label">OTHER SPEAKING DISCIPLINES</p><nav class="drawer-formats" aria-label="Additional speech formats"><a href="informative.html">Informative</a><a href="extemporaneous.html">Extemporaneous</a><a href="ceremonial.html">Ceremonial</a><a href="storytelling.html">Storytelling</a></nav></div></dialog>
+<main><section id="practice" class="section wrap">
+ <div class="section-heading"><div><p class="eyebrow">THE PRACTICE LAB</p><h2>Think on your feet.</h2></div><p>Simulate the competition: draw three unseen topics, choose one, prepare under the clock, and deliver a speech within the prescribed time.</p></div>
+ <div class="lab"><div class="lab-main">
+ <div class="lab-title"><span>Impromptu trainer</span><span id="stageTag" class="stage-tag">READY</span></div>
+ <div class="controls competition-controls"><label>Competition format<select id="competitionMode"><option value="wid">WIDPSC · Worlds</option><option value="edu-j">EduDrift · Junior (7–13)</option><option value="edu-s">EduDrift · Senior (14–18)</option><option value="custom">Custom training</option></select></label><div id="customControls" hidden><label>Preparation<select id="prepTime"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option><option value="300">5 minutes</option><option value="0">No preparation</option></select></label><label>Speaking time<select id="speechTime"><option value="60">1 minute</option><option value="120" selected>2 minutes</option><option value="180">3 minutes</option><option value="300">5 minutes</option></select></label></div></div>
+ <p id="modeRules" class="mode-rules"></p>
+ <div class="prompt-box"><p class="eyebrow" id="promptCategory">TOPIC DRAW</p><h3 id="promptText">Draw three unseen topics when you are ready.</h3><div id="promptChoices" class="prompt-choices" role="group" aria-label="Choose one topic"></div></div>
+ <div class="timer-row"><div class="timer"><span id="timerDisplay">02:00</span><small id="timerLabel">Preparation time</small></div><div class="timer-actions"><button class="button dark-button" id="startBtn">Draw topics &amp; start prep</button><button class="button outline" id="finishBtn" disabled>Begin speech</button><button class="button outline" id="pauseBtn" disabled>Pause (practice)</button><button class="text-button" id="resetBtn">Reset</button></div></div>
+ <div class="bar"><div id="progress"></div></div><p id="timerMessage" role="status" class="timer-message">The prep timer starts immediately when the topics appear.</p>
+ </div><aside class="lab-side">
+ <p class="eyebrow">A POSSIBLE FRAMEWORK</p><h3>Structure under pressure.</h3>
+ <ol class="prep-steps"><li><b>Point</b><span>Find an angle or central idea that fits the topic.</span></li><li><b>Reason</b><span>Develop the idea with thoughtful reasoning.</span></li><li><b>Example</b><span>Use a concrete story, analogy or observation.</span></li><li><b>Point</b><span>Return to your central message with a strong close.</span></li></ol>
+ <p class="tip">PREP is optional, not a WIDPSC rule. A reflective, humorous or narrative approach can also work. Use notes only as your chosen competition permits.</p>
+ </aside></div>
+ <div class="reflection"><div><p class="eyebrow">SELF-ASSESSMENT</p><h3>Reflect on your delivery.</h3><p>Rate yourself from 1 to 5 for personal reflection. This is not a competition ballot.</p></div><div class="rubric" id="rubric"></div><div><label class="notes-label" for="notes">What will you improve next time?</label><textarea id="notes" placeholder="Record one strength and one improvement..." rows="3"></textarea><div class="reflection-actions"><button class="button outline" id="saveReflection">Save reflection</button><span id="reflectionStatus" role="status"></span></div></div></div>
+<div id="practiceScore"></div>
+</section>
+<section class="practice-learning wrap"><div class="practice-learning-inner"><div><p class="eyebrow">MAKE EACH SESSION COUNT</p><h2>Practise with a purpose.</h2><p>Impromptu speaking improves through thoughtful repetition. For a competition simulation, use unseen topics and never recycle a memorised speech. In a separate technique drill, you can revisit a topic to experiment with a different angle or example. Follow your event’s notes rules.</p><a class="practice-link" href="impromptu.html">Read the full impromptu guide</a></div><div><h3>Before you speak</h3><p>Interpret the prompt, choose a position, and outline a reason and example.</p><h3>After you speak</h3><p>Ask yourself: Did I answer the topic? Did the example prove my point? Did I finish purposefully? Choose one improvement for the next attempt.</p></div></div></section></main>
+<footer><div class="wrap footer-grid"><a class="brand footer-brand" href="index.html"><span class="mark">O<span>.</span></span><span>THE ORATORY<br><b>PROJECT</b></span></a><p>Study rhetoric. Practise deliberately. Speak with purpose.</p><button class="text-button" id="manageContent">Manage site content</button></div><div class="wrap footer-note">The Oratory Project · Educational speaking resource. Competition conventions and time limits vary by organiser.</div></footer>
+<dialog id="editor"><form id="editorForm"><div class="dialog-head"><h2 id="editorTitle"></h2><button type="button" class="close" id="closeEditor" aria-label="Close">×</button></div><div id="editorFields"></div><p class="local-note">Edits are saved in this browser. Export your content to back it up or share it for a permanent site update.</p><div class="dialog-actions"><button type="button" class="button outline" id="cancelEditor">Cancel</button><button type="submit" class="button dark-button" id="saveEditor">Save</button></div></form></dialog>
+<script src="curriculum.js"></script>
+<script src="competition.js"></script>
+<script src="app.js"></script>
+</body></html>
